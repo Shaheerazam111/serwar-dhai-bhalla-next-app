@@ -51,9 +51,9 @@
 }
 
 body {
-  background: linear-gradient(to left, #ee656e, #c471ed, #54c6e0);
+  /* background: linear-gradient(to left, #ee656e, #c471ed, #54c6e0);
   background-size: 300% 300%; 
-  animation: gradientMove 10s ease infinite;
+  animation: gradientMove 10s ease infinite; */
   height: 100vh;
   margin: 0;
 }
